@@ -1,0 +1,9 @@
+{
+  "mods": {
+    "persia": {
+      "sha256": "07c09b91911c164dab05f24bea71207f11e95d8147d3f76ce5e7488778f49fc7",
+      "version": "0.7.14"
+    }
+  },
+  "schema": "garrison.publisher/v1"
+}
