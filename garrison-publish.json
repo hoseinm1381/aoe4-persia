@@ -1,13 +1,13 @@
 {
   "mods": {
     "persia": {
-      "sha256": "a41bc100e656384ad3f5a54a30709347c2863699d5e86a0f89be2fb87312eaaf",
+      "sha256": "56ec5004e5255ec4543e456de0befced9f8c5f6fc033f918115e5a563a905c65",
       "tags": [
         "civilization",
         "persia",
         "middle-east"
       ],
-      "version": "0.9.10"
+      "version": "0.9.11"
     }
   },
   "schema": "garrison.publisher/v1"
