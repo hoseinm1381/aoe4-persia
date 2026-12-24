@@ -1,0 +1,12 @@
+{
+  "version": "0.9.13",
+  "date": "2026-12-24",
+  "changes": "Refresh the catalog flag to match the in-game artwork. Keep the existing Dominion fix and gameplay unchanged.",
+  "base": {
+    "name": "persia-0.9.12.zip",
+    "version": "0.9.12",
+    "zip": "ed25066c460a75bc86fcb3d2035fc945ab1afef6c6750820c77a852a52135096",
+    "sga": "c665e80377461e35ebf9a9c411c031818411549ab35c56fc1887711956ee5b00"
+  },
+  "cover_sha256": "f7a78db1fbaf29e1d588b675527a23dd2602f09c162eb49ae1fbe09ef236101e"
+}
