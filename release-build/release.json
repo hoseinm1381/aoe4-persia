@@ -1,0 +1,40 @@
+{
+  "id": "persia",
+  "mod_key": "persia",
+  "version": "0.9.11",
+  "date": "2026-12-24",
+  "owner": "067d2031d0824348b3e756d973932702",
+  "base": {
+    "name": "persia-0.9.10.zip",
+    "version": "0.9.10",
+    "tag": "persia-v0.9.10",
+    "zip": "a41bc100e656384ad3f5a54a30709347c2863699d5e86a0f89be2fb87312eaaf",
+    "sga": "9d4448ce66faab162cbf1ddce3f4e6edec2c0f3eecdbfb2afe56a7720e3ac249"
+  },
+  "simulation": "scar/persia/garrison_civ_ai.scar",
+  "members": {
+    "scar/persia/garrison_civ_ai.scar": "ccaca46fd3845cf58a690bed785087405b560635773c662dfcd20c1b2313f146",
+    "ui/icons/garrison/persia/presentation/flag_list_small.rrtex": "20cde856a2c53f9c2c13c932576b3150ba15f2d178e22615b1d40f609f69ef36",
+    "ui/icons/garrison/persia/presentation_060/flag_list_small.rrtex": "c7f1ff1e27359d153df8db2b827a4e3ce31e5a2a46ae7d5e9a7da089975d0472",
+    "ui/icons/persia/safavid_flag.rrtex": "71a805f908cba5fbf75730616f46ca7de7d791bcd38e5db7ec7fd7031e9ab2cb",
+    "ui/images/garrison/persia/presentation/flag_background.rrtex": "c71fd4b5736b7d414ac1f9883098c11882902c6d9002be513f69c40493b96db4",
+    "ui/images/garrison/persia/presentation/flag_fade.rrtex": "ba3c559bf33d3761509f101b33864a3c55f4b3ea52edabe3cc6022b28c763e6b",
+    "ui/images/garrison/persia/presentation/flag_list.rrtex": "01e22e8295f1e25d7bb16e0aca6618bd56601e4fd51ce80af30300764b7a73e0",
+    "ui/images/garrison/persia/presentation/flag_list_small.rrtex": "a57ad7cbd0e17763ee2f33f306d1bc69cba8d945aef2e3f3dffaa4ba68fce3a7",
+    "ui/images/garrison/persia/presentation/flag_loading.rrtex": "ac8839097c0697f4d76afc71163a59f9e3722ad5f9e70f00c48fa476eb53f64c",
+    "ui/images/garrison/persia/presentation/flag_mastery.rrtex": "df5817e52e46700cff28f92089abb869902f0a796d0df0d0b39a64c32e754edd",
+    "ui/images/garrison/persia/presentation/flag_pattern.rrtex": "754f4c53cc202f6af232d315d90bb021f956642380a3ed5475189fb39b9d368c",
+    "ui/images/garrison/persia/presentation/flag_secondary.rrtex": "137c68fb74214f33cc99504163c5b905648e73d989715fabe9efd6ac4417b92a",
+    "ui/images/garrison/persia/presentation/flag_secondary_small.rrtex": "9004feafeac9bc105e5a773e06e9ece6adf70c8c253d0dcffa7ceece6a93edec",
+    "ui/images/garrison/persia/presentation_011/flag_fade.rrtex": "db7d49625db5d56119ff3062584eaa283ed29b890c5579f5245dce5e86ea70f9",
+    "ui/images/garrison/persia/presentation_011/flag_list.rrtex": "fb2dc08683ec9fa7f19a154b9c01887aa220c41916cdca7ce38ca31c88508a65",
+    "ui/images/garrison/persia/presentation_011/flag_list_small.rrtex": "ad83c528051d599b18f23175228e4307f68ac970e410ecec645bc4ae108e7249",
+    "ui/images/garrison/persia/presentation_011/flag_loading.rrtex": "ca7b637d344e21dbaae2f70a502f7131dc0b1648bd980637a99f131b9340bf6f",
+    "ui/images/garrison/persia/presentation_011/flag_mastery.rrtex": "c6a33d84b6e2886c34600c7b03da563bb244b76f13aa3971ac4307174b84fd35",
+    "ui/images/garrison/persia/presentation_011/flag_pattern.rrtex": "3eea95492570632efd75280deb772fa85a30e62a1058f94239b88c63998c4047",
+    "ui/images/garrison/persia/presentation_011/flag_secondary.rrtex": "56803e2f9dc72d5f2b2e432bee9d78f2143287b130e83022a1077b128849893f",
+    "ui/images/garrison/persia/presentation_011/flag_secondary_small.rrtex": "7b97e7e95cedc02eefb963293ab495e2bfafa8078d495dc2c8e82385c31c034a",
+    "ui/images/garrison/persia/presentation_060/flag_background.rrtex": "510b826cf43e8acc9b5aa0c127778dbf53de262a21bc639d2c667afe343e9f48"
+  },
+  "changes": "Uses world positions for AI construction and stable unit order for AI choices. Updates lobby flags, the loading screen, player card, HUD and mastery banner. Keeps the original tile."
+}
